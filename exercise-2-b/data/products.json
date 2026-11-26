@@ -1,0 +1,14 @@
+[
+  {
+    "id": "runner",
+    "name": "Cloud Runner",
+    "priceCents": 19999,
+    "sale": false
+  },
+  {
+    "id": "boot",
+    "name": "Trail Boot",
+    "priceCents": 24900,
+    "sale": true
+  }
+]

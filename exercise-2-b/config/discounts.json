@@ -1,0 +1,7 @@
+{
+  "loyalty": {
+    "minCompletedOrders": 5,
+    "rate": 0.15,
+    "excludeSale": false
+  }
+}

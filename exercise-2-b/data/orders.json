@@ -1,0 +1,46 @@
+[
+  {
+    "id": "Z-1041",
+    "status": "delivered",
+    "deliveredAt": "2026-03-18",
+    "lines": [{ "productId": "boot", "quantity": 1 }],
+    "itemsCents": 24900,
+    "discountCents": 0,
+    "shippingCents": 1500,
+    "totalCents": 26400,
+    "refundedItemsCents": 0
+  },
+  {
+    "id": "Z-1042",
+    "status": "delivered",
+    "deliveredAt": "2026-04-01",
+    "lines": [{ "productId": "runner", "quantity": 1 }],
+    "itemsCents": 19999,
+    "discountCents": 2000,
+    "shippingCents": 1500,
+    "totalCents": 19499,
+    "refundedItemsCents": 5000
+  },
+  {
+    "id": "Z-1043",
+    "status": "shipped",
+    "deliveredAt": null,
+    "lines": [{ "productId": "runner", "quantity": 2 }],
+    "itemsCents": 39998,
+    "discountCents": 4000,
+    "shippingCents": 0,
+    "totalCents": 35998,
+    "refundedItemsCents": 0
+  },
+  {
+    "id": "Z-1044",
+    "status": "delivered",
+    "deliveredAt": "2026-04-01",
+    "lines": [{ "productId": "runner", "quantity": 2 }],
+    "itemsCents": 39998,
+    "discountCents": 4000,
+    "shippingCents": 0,
+    "totalCents": 35998,
+    "refundedItemsCents": 0
+  }
+]

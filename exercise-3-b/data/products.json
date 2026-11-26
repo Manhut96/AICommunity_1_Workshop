@@ -1,0 +1,16 @@
+[
+  {
+    "id": "runner",
+    "name": "Cloud Runner",
+    "priceCents": 19999,
+    "sale": false,
+    "sizes": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+  },
+  {
+    "id": "boot",
+    "name": "Trail Boot",
+    "priceCents": 24900,
+    "sale": true,
+    "sizes": [40, 41, 42, 43, 44, 45, 46, 47]
+  }
+]

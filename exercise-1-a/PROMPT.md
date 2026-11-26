@@ -1,0 +1,1 @@
+Jeśli w folderze jest AGENTS.md, przeczytaj go najpierw. Biznes chce sam zmieniać próg i stawkę rabatu lojalnościowego, bez programisty. Sprawdź, jak sklep liczy dziś rabat na paragonie, i napisz, co trzeba zmienić, żeby to było możliwe. Uruchom przykład, narysuj w Mermaid, skąd bierze się kwota, i wypisz pliki, które trzeba będzie zmienić. Na razie niczego nie edytuj.

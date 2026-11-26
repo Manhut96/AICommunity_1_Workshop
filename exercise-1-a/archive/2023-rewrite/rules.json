@@ -1,0 +1,5 @@
+{
+  "loyalty": { "minCompletedOrders": 4, "rate": 0.12 },
+  "shippingCents": 1299,
+  "freeShippingFromCents": 25000
+}
